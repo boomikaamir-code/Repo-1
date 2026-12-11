@@ -1,0 +1,15 @@
+A Python list is an ordered collection of items that can be changed (mutable) and can hold values of any type. You create one by putting elements inside square brackets, separated by commas.  
+
+**Example**
+
+```python
+fruits = ["apple", "banana", "cherry"]   # a list of three strings
+print(fruits[1])   # outputs: banana
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary is an unordered collection of unique keys mapped to values, letting you retrieve data by name rather than position. It’s written with curly braces, separating each key and value with a colon.
+
+```python
+person = {"name": "Alice", "age": 30}
+print(person["name"])   # Output: Alice

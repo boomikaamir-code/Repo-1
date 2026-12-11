@@ -1,0 +1,3 @@
+I’m ChatGPT, an AI language model created by OpenAI, here to help you with information, creativity, and problem‑solving.
+Python is working!
+My Groq project is starting...

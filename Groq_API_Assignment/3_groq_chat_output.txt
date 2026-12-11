@@ -1,0 +1,18 @@
+Chat Turn 1:
+Use a **for** loop to iterate over each element in the list, and put the code you want to run inside the loop’s block. For example, this prints every item one by one:
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+
+for item in items:
+    print(item)
+```
+Chat Turn 2 (remembers Turn 1):
+Check each element with `startswith('m')` inside the loop, and print only when the test is true.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+
+for item in items:
+    if item.startswith('m'):
+        print(item)      # prints: milk, maggi, mushroom

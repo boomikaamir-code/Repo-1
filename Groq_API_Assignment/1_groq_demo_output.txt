@@ -1,0 +1,7 @@
+**Artificial Intelligence (AI) is like a brain that we give to computers so they can do things that normally need human thinking.** 
+
+- **Learning:** Just as we learn from experience, AI can look at lots of data (pictures, words, numbers) and figure out patterns. For example, a program can learn to recognize cats in photos after seeing thousands of cat pictures.  
+- **Reasoning:** After learning, AI can make decisions or give answers based on what it has learned, like suggesting the fastest route on a map or recommending a movie you might like.  
+- **Doing Tasks:** With this “learned brain,” AI can perform tasks such as translating languages, playing games, helping doctors diagnose illnesses, or chatting with you online.
+
+In short, AI is a set of computer techniques that let machines **learn, think, and act** in ways that look similar to how humans do, without needing a human to tell them every single step.
