@@ -31,6 +31,3 @@ Source
 
 Original notebook provided for Session 3.
 
-Author
-
-My RAG Session 3 Practice Repository.
